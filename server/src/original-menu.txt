@@ -1,0 +1,252 @@
+Discuss
+Booking
+Booking / Pre Booking
+Booking / Reporting
+Booking / Reporting / CRO Reports
+Operations
+Operations / Jobs
+Operations / Jobs / Sea Export
+Operations / Jobs / Sea Import
+Operations / Jobs / Consolidation
+Operations / Manifest
+Operations / EDI
+Operations / EDI / Import EDI
+Operations / Charge Assignment
+Operations / Tracking
+Operations / Tracking / Container Activity
+Operations / Reporting
+Operations / Reporting / Freight Manifest Report
+Operations / Reporting / Operation Report
+Operations / Reporting / Principal SOA Report
+Operations / Reporting / Container Maintainance Report
+Operations / Configuration
+Operations / Configuration / Container lines
+Operations / Configuration / Job Stages
+Operations / Configuration / Shipment Status
+Maintenance
+Maintenance / Maintenance Requests
+Maintenance / Configuration
+Maintenance / Configuration / Maintenance Team
+Maintenance / Configuration / Work Centers
+Maintenance / Configuration / Request Type
+Maintenance / Configuration / Check List
+Calendar
+Repair
+Repair / Repair Request
+Repair / Repair Jobs
+Repair / Configuration
+Repair / Configuration / Repair Activity
+Schedules
+Schedules / Sailing Schedules
+Contacts
+Contacts / Contacts
+Contacts / Principal
+Contacts / Configuration
+Contacts / Configuration / Contact Tags
+Contacts / Configuration / Contact Titles
+Contacts / Configuration / Industries
+Contacts / Configuration / Localization
+Contacts / Configuration / Localization / Countries
+Contacts / Configuration / Localization / Fed. States
+Contacts / Configuration / Localization / Country Group
+Contacts / Configuration / Bank Accounts
+Contacts / Configuration / Bank Accounts / Banks
+Contacts / Configuration / Bank Accounts / Bank Accounts
+Accounting
+Accounting / Dashboard
+Accounting / Customers
+Accounting / Customers / Invoices
+Accounting / Customers / Credit Notes
+Accounting / Customers / Receipts
+Accounting / Customers / Payments
+Accounting / Customers / Products
+Accounting / Customers / Customers
+Accounting / Vendors
+Accounting / Vendors / Bills
+Accounting / Vendors / Refunds
+Accounting / Vendors / Receipts
+Accounting / Vendors / Payments
+Accounting / Vendors / Products
+Accounting / Vendors / Vendors
+Accounting / Accounting
+Accounting / Accounting / Miscellaneous
+Accounting / Accounting / Miscellaneous / Journal Entries
+Accounting / Accounting / Journals
+Accounting / Accounting / Journals / Sales
+Accounting / Accounting / Journals / Purchases
+Accounting / Accounting / Journals / Bank and Cash
+Accounting / Accounting / Journals / Miscellaneous
+Accounting / Accounting / Ledgers
+Accounting / Accounting / Ledgers / General Ledger
+Accounting / Accounting / Ledgers / Partner Ledger
+Accounting / Accounting / Management
+Accounting / Accounting / Management / Deferred Expenses
+Accounting / Accounting / Management / Deferred Revenue
+Accounting / Accounting / Management / Assets
+Accounting / Accounting / Management / Automatic Transfer
+Accounting / Accounting / Security Deposit
+Accounting / Accounting / Security Deposit / Security Deposit
+Accounting / Accounting / Post Dated Cheque (PDC)
+Accounting / Accounting / Post Dated Cheque (PDC) / PDC Payments
+Accounting / Accounting / Principal SOA
+Accounting / Accounting / Principal SOA / Principal SOA Summary
+Accounting / Accounting / Actions
+Accounting / Accounting / Actions / Reconciliation
+Accounting / Accounting / Actions / Lock Dates
+Accounting / Accounting / Actions / Import Statement
+Accounting / Reporting
+Accounting / Reporting / Management
+Accounting / Reporting / Management / Invoice Analysis
+Accounting / Reporting / Management / Product Margins
+Accounting / Reporting / Management / Accounting: Principal SOA Report
+Accounting / Reporting / Finance Reports
+Accounting / Reporting / Finance Reports / Balance Sheet
+Accounting / Reporting / Finance Reports / Profit & Loss
+Accounting / Reporting / Finance Reports / Customer Due Report
+Accounting / Reporting / Finance Reports / Invoices List: Vessel/Voyage wise
+Accounting / Reporting / Finance Reports / Bank Ledger Report: Detailed
+Accounting / Reporting / Finance Reports / Accounting: Tax Report
+Accounting / Reporting / Audit Reports
+Accounting / Reporting / Audit Reports / Tax Report
+Accounting / Reporting / Audit Reports / General Ledger
+Accounting / Reporting / Audit Reports / Customer Statement Of Account
+Accounting / Reporting / Audit Reports / Trial Balance
+Accounting / Reporting / Partner Reports
+Accounting / Reporting / Partner Reports / Partner Ledger
+Accounting / Reporting / Partner Reports / Balance Confirmation Report
+Accounting / Reporting / Partner Reports / Aged Payable
+Accounting / Reporting / Partner Reports / Aged Receivable
+Accounting / Configuration
+Accounting / Configuration / Settings
+Accounting / Configuration / Invoicing
+Accounting / Configuration / Invoicing / Payment Terms
+Accounting / Configuration / Invoicing / Incoterms
+Accounting / Configuration / Invoicing / Invoice Terms & Condition
+Accounting / Configuration / Banks
+Accounting / Configuration / Banks / Add a Bank Account
+Accounting / Configuration / Banks / Banks
+Accounting / Configuration / Banks / Bank Accounts
+Accounting / Configuration / Banks / Reconciliation Models
+Accounting / Configuration / Banks / Cheque Book Master
+Accounting / Configuration / Accounting
+Accounting / Configuration / Accounting / Chart of Accounts
+Accounting / Configuration / Accounting / Taxes
+Accounting / Configuration / Accounting / Journals
+Accounting / Configuration / Accounting / Currencies
+Accounting / Configuration / Accounting / Fiscal Positions
+Accounting / Configuration / Accounting / Journal Groups
+Accounting / Configuration / Accounting / Account Group
+Accounting / Configuration / Accounting / Fiscal Years
+Accounting / Configuration / Accounting / Statement Sheet Mappings
+Accounting / Configuration / Accounting / Chart Of Account Sequence
+Accounting / Configuration / Accounting / Opening Balance of Chart of Account
+Accounting / Configuration / Payments
+Accounting / Configuration / Payments / Payment Acquirers
+Accounting / Configuration / Management
+Accounting / Configuration / Management / Product Categories
+Accounting / Configuration / Management / Cash Roundings
+Accounting / Configuration / Management / Deferred Revenue Models
+Accounting / Configuration / Management / Deferred Expense Models
+Accounting / Configuration / Management / Asset Models
+Accounting / Configuration / Management / Analytic Items
+Accounting / Configuration / Analytic Accounting
+Accounting / Configuration / Analytic Accounting / Analytic Accounts
+Accounting / Configuration / Analytic Accounting / Analytic Account Groups
+Accounting / Configuration / Analytic Accounting / Analytic Tags
+Accounting / Configuration / Analytic Accounting / Analytic Defaults Rules
+Accounting / Configuration / Account Finance Reports
+Accounting / Configuration / Account Finance Reports / Account Finance Reports
+Administration
+Administration / Manage
+Administration / Manage / Incoterm
+Administration / Manage / Carriers
+Administration / Manage / Carrier Agent
+Administration / Manage / HS Codes
+Administration / Manage / UN/LOCODE Locations
+Administration / Manage / Commodity
+Administration / Manage / Custom Locations
+Administration / Manage / Email
+Administration / Manage / Email / Outgoing Mail Servers
+Administration / Manage / Email / Incoming Mail Servers
+Administration / Manage / Email / Email Templates
+Administration / Manage / Charge Master
+Administration / Manage / Container Activity
+Administration / Manage / Languages
+Administration / Manage / Container Category
+Administration / Manage / Container Type
+Administration / Manage / Party Type
+Administration / Manage / Status Change Reasons
+Administration / Manage / Serial Number
+Administration / Manage / Ports
+Administration / Manage / Location Type
+Administration / Manage / Warehouse/Depot
+Administration / Manage / Terminals
+Administration / Manage / Localization
+Administration / Manage / Localization / Countries
+Administration / Manage / Localization / Fed. States
+Administration / Manage / Localization / Country Group
+Administration / Manage / Localization / Cities
+Administration / Manage / Shipment Change Reason
+Administration / Manage / Vessels
+Administration / Manage / Vessels / Vessel
+Administration / Manage / Vessels / Vessel Category
+Administration / Manage / Container Registry
+Administration / Manage / Container Status
+Administration / Companies & Users
+Administration / Companies & Users / Companies
+Administration / Companies & Users / Departments
+Administration / Companies & Users / Users
+Administration / Companies & Users / Groups
+Administration / Companies & Users / Sales Team
+Administration / Companies & Users / Allow For Access
+Administration / Companies & Users / Allow For Access / Menu Items
+Administration / Companies & Users / Allow For Access / Models
+Administration / Companies & Users / Allow For Access / Groups
+Administration / Tariff
+Administration / Tariff / Charges Tariff
+Administration / Freight Masters
+Administration / Freight Masters / Freight Product
+Administration / Freight Masters / Unit of Measures
+Administration / Freight Masters / Product JSON Specifications
+Administration / Freight Masters / JSON Spec Importer
+Administration / Freight Masters / EDI
+Administration / Freight Masters / EDI / EDI Template
+Administration / Freight Masters / EDI / EDI Mapping Type
+Administration / Freight Masters / Container ISO Group
+Administration / Freight Masters / Container ISO Code
+Administration / Freight Masters / Transport Modes
+Administration / Freight Masters / Shipment Types
+Administration / Freight Masters / Cargo Types
+Administration / Freight Masters / Consolidation Types
+Administration / Freight Masters / Service Modes
+Administration / Freight Masters / Container Service Modes
+Administration / Freight Masters / Event Types
+Administration / Freight Masters / Document Types
+Administration / Freight Masters / Adjustment Ratio Type
+Administration / Freight Masters / Measurement Basis
+Administration / Freight Masters / Charge Type Tags
+Administration / Freight Masters / Shipment Job Type
+Administration / Freight Masters / Freight Shipment Tag
+Administration / Freight Masters / HAZ
+Administration / Freight Masters / HAZ / HAZ Class
+Administration / Freight Masters / HAZ / HAZ Sub Class
+Administration / Freight Masters / HAZ / Package Info
+Administration / Document Reports
+Administration / Document Reports / Document Product
+Administration / Document Reports / MRT Documents
+Administration / Document Reports / MRT Documents / MRT Templates
+Administration / Document Reports / MRT Documents / MRT JSON Spec
+Administration / Document Reports / Docx Reports
+Administration / Configurations
+Administration / Configurations / EDI Discrepancy Data
+Apps
+Apps / Apps
+Apps / Apps / Main Apps
+Apps / Apps / Theme Store
+Apps / Apps / Third-Party Apps
+Settings
+Settings / General Settings
+Settings / Users & Companies
+Settings / Users & Companies / Users
+Settings / Users & Companies / Companies
+Apps

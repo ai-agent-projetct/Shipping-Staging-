@@ -1,0 +1,152 @@
+## nvocc.pre.booking
+[(main)] state,export_job_count,name,gate_pass_no,cro_no,message_follower_ids,activity_ids,message_ids
+[Customer] client_id,client_address_id,approving_user_id,approver_reject_reason,shipment_job_type_id,empty_depot_id,date,booking_expiry_date,team_id,user_id,company_id
+[Mode of Shipment] transport_mode_id,cargo_type_id,shipment_type_id,consolidation_type_id
+[General Information] service_mode_id,transit_time,estimated_pickup,origin_country_id,origin_un_location_id,port_of_loading_id,tag_ids,reference_number,incoterm_id,expected_delivery,destination_country_id,destination_un_location_id,port_of_discharge_id,carrier_id
+[Parties] shipment_partner_ids
+[Vessel Details] schedule_ids
+[Container Summary] pre_booking_container_line_ids
+[Container Details] container_summary_message,seal_number_message,container_message,pre_booking_cargo_line_ids
+[Additional Info] product_ids,egm_number,is_dangerous_good,haz_sub_class_id,egm_date,haz_class_id,haz_un_number
+[Monetary Details] goods_value,goods_value_currency_id,insurance_value,insurance_value_currency_id
+[Declared Weight & Volume] auto_update_weight_volume,pack_unit,pack_unit_uom_id,gross_weight_unit,gross_weight_unit_uom_id,net_weight_unit,net_weight_unit_uom_id,volume_unit,volume_unit_uom_id,weight_volume_unit,weight_volume_unit_uom_id,chargeable,chargeable_uom_id
+[Charges] pre_booking_line_ids
+[Charges Summary] estimated_total_cost,estimated_profit,estimated_total_revenue,estimated_margin_percent
+[TAB Terms & Conditions] note
+[TAB Remarks] remarks
+## nvocc.service.job
+[(main)] do_report_template_id,endorsement_report_template_id,igm_report_template_id,gate_report_template_id,security_deposit_refund_template_id,import_state,export_state,payment_terms_mismatch,nvocc_revenue_charges_count,nvocc_cost_charges_count,nvocc_principal_charges_count,nvocc_detention_charges_count,invoice_count,vendor_bill_count,container_activity_count,maintenance_request_count,document_count,deposit_amount,refund_requisition_count,credit_note_count,debit_note_count,name,mbl_number,hbl_number,gate_pass_no,cro_no,deposit_received,deposit_adjusted_amount,deposit_refunded_amount,deposit_amount,total_detention_received,detention_adjusted,detention_refunded,detention_balance,message_follower_ids,activity_ids,message_ids
+[General Details] shipment_date,shipment_type_id,cargo_type_id,part_shipment_type,primary_shipment_id,secondary_shipment_id,console_id,empty_depot_id,pre_booking_id,job_type_id,transport_mode_id,service_mode_id,company_id,customer_reference_number,payment_terms,job_manifest_id,inco_term_id,tag_ids,user_id,team_id,sale_agent_id,parent_id,index_number,doc_number,do_validity
+[Declared Weight & Volume] auto_update_weight_volume,pack_unit,pack_unit_uom_id,volume_unit,volume_unit_uom_id,gross_weight_unit,gross_weight_unit_uom_id,weight_volume_unit,weight_volume_unit_uom_id,net_weight_unit,net_weight_unit_uom_id,chargeable_kg,chargeable_uom_id
+[Parties] shipment_partner_ids
+[Vessel Detail] vessel_id,etd_time,atd_time,vir_date,voyage_id,eta_time,ata_time,shipping_line_id,sailing_date,vir_no
+[Port Detail] origin_un_location_id,origin_port_un_location_id,via_port_id,destination_un_location_id,destination_port_un_location_id
+[TAB Container Detail] container_message,container_ids
+[TAB BL Info] on_board_place,place_of_issue,form_e_number,marksn_number,on_board_date,place_of_issue_date,form_e_date,description,type_of_bl,index_type,free_days
+[TAB BL Info > Stamps] stamp_ids
+[TAB Insurance] is_insured,policy_number,policy_holder,issued_by,issued_date,goods_value_amount,goods_value_currency_id,insurance_value_amount,insurance_value_currency_id
+[TAB Cut-Off Dates] carrier_vessel_cut_off_datetime,container_gate_in_cut_off_date,vessel_berthing_date,sob_date,si_cut_off_date,cy_cut_off_date
+[TAB Routing] routes_ids
+[TAB Milestones Tracking] event_ids
+[TAB T & C] terms_ids
+[TAB Additional Information] boe_number,ownership_id,do_number,boe_date,igm_number,do_date,ownership,igm_date,do_issue_by,place_of_receipt,egm_date,egm_number,no_of_origin_copy,licence_no,is_empty_job
+[Job Summary] estimated_revenue,received_revenue,due_revenue,estimated_cost,paid_cost,due_cost
+## nvocc.manifest
+[(main)] igm_report_template_id,status,id,name,year
+[General Details] shipment_type_id,terminal_id,book_no,starting_index,amendment_date,oversea_agent_id,manifest_ref,guarantee_no,doc_received_at,principal_id,pre_alert_date,operator_code,country_id,company_id
+[Vessel Details] vessel_id,shipping_line_id,igm_no,igm_no,shad_no,arrival_date,arrival_date,voyage_id,vir_no,igm_date,igm_date,ground_datetime
+[Port Details] local_port_id,depot_id,last_port_call_id
+[Remark] remark
+[Summary] total_hbl_count,total_mbl_count,total_container_count,total_20ft_count,total_40ft_count
+[TAB Jobs] service_job_ids
+## container.registry
+[(main)] name,principal_id,yom,container_type_id,weight_limit,weight_uom_id,remark
+## container.activity
+[(main)] manifest_id,nvocc_service_job_id,container_id,remark
+[Location & Activity] location_type_id,location_id,activity_id,nvocc_container_last_activity_id,activity_date,activity_mode
+[Container Info] container_status,principal_id,container_type_id
+## res.partner
+[(main)] same_vat_partner_id,meeting_count,total_invoiced,deposit_amount,total_billed,payment_token_count,image_1920,company_type,name,name,company_name,customer_code,mark_as_default,street,street2,state_id,city_id,zip,country_id,vat_label,vat,category_ids,freight_carrier_id,container_ownership_ntn,function,phone,mobile,fax,email,website,title,lang,category_id,contact_person,message_follower_ids,activity_ids,message_ids
+[TAB Addresses] child_ids
+[TAB Sales & Purchase > Sales] user_id,property_payment_term_id,property_product_pricelist
+[TAB Sales & Purchase > Purchase] property_supplier_payment_term_id
+[TAB Sales & Purchase > Fiscal Information] property_account_position_id
+[TAB Sales & Purchase > Misc] ref,company_id,industry_id
+[TAB Invoicing > Bank Accounts] bank_ids
+[TAB Invoicing > Accounting Entries] property_account_receivable_id,property_account_payable_id
+[TAB Invoicing > Credit Limits] credit,credit_limit_compute,credit_limit_compute
+[TAB Internal Notes] comment
+[TAB Internal Notes > Warning on the Invoice] invoice_warn,invoice_warn_msg
+## account.move
+[(main)] mrt_report_template_id,mrt_advance_detention_report_template_id,mrt_detention_report_template_id,state,edi_web_services_to_process,edi_error_message,edi_error_message,edi_error_message,tax_lock_date_message,date,partner_credit_limit,partner_credit,partner_credit_limit,partner_credit,display_name_deferred_asset,invoice_total,credit_total,bill_total,debit_total,container_count,move_type,highest_name,name,partner_id,ref,ref,tax_cash_basis_origin_move_id,payment_reference,partner_bank_id,invoice_vendor_bill_id,source_number,is_terminal_bill,shipment_type_ids,vessel_id,voyage_id,add_charges_from,add_from,charge_service_job_ids,adjusted_move_id,principal_id,invoice_date,date,invoice_date_due,invoice_payment_term_id,journal_id,currency_id,label,nvocc_charge_service_job_ids,currency_exchange_rate,edi_state,transaction_type,cheque_number,cheque_date,auto_remarks,message_follower_ids,activity_ids,message_ids
+[TAB Invoice Lines] invoice_line_ids,narration,tax_totals_json,invoice_payments_widget,amount_residual,invoice_outstanding_credits_debits_widget
+[TAB Journal Items] line_ids
+[TAB Detention Adjustment] detention_adjustment_line_ids,total_remaining_balance,total_adjusted_amount
+[TAB Security Deposit Adjustment] security_deposit_adjustment_ids,total_sd_adjusted_amount
+[TAB Other Info > Invoice] ref,invoice_user_id,partner_bank_id,qr_code_method,deposit_adjusted_move_ids
+[TAB Other Info > Accounting] company_id,invoice_incoterm_id,fiscal_position_id,invoice_cash_rounding_id,invoice_source_email,auto_post,to_check,invoice_user_id
+[TAB Other Info] auto_post,reversed_entry_id,to_check,fiscal_position_id,company_id,narration
+[TAB Terms & Conditions] invoice_terms_template_id,notes
+## account.payment
+[(main)] state,tax_lock_date_message,edi_web_services_to_process,edi_error_message,edi_error_message,edi_error_message,opening_invoice_bill_ids_count,reconciled_invoices_count,reconciled_bills_count,reconciled_statements_count,refunds_count,name,is_internal_transfer,payment_type,partner_id,partner_id,amount,currency_id,date,ref,deposit_amount,total_remaining_amount,outstanding_balance,auto_remarks,journal_id,edi_state,payment_method_line_id,cheque_no,cheque_date,cheque_ref,payment_token_id,partner_bank_id,partner_bank_id,partner_bank_id,withholding_tax_id,place_of_collection,cheque_pay_order_no,payer_id,cheque_date,destination_journal_id,source_payment_id,qr_code,narration,message_follower_ids,activity_ids,message_ids
+## security.deposit
+[(main)] state,move_count,name,deposit_type,ref,partner_id,service_job_id,is_refunded_posted,journal_id,payment_method_line_id,currency_id,company_id,deposit_in_bank_date,deposit_amount,posted_amount,adjusted_amount,refundable_amount,refunded_amount,deposit_date,posted_date,refund_date,refunded_move_ids,remarks,message_follower_ids,activity_ids,message_ids
+[Received Payment Details] received_payment_line
+[Refunded Payment Details] refunded_payment_line
+## security.deposit.refund.requisition
+[(main)] state,name
+[Job Details] client_id,date,importer_id,nvocc_service_job_id,hbl_number,mbl_number,index,vessel_id,voyage
+[Payment Details] security_deposit_received,invoice_balance_amount,adjusted_sd_deposit_amount,refund_amount,pay_to,payer
+[Other Details] arrival_date,free_days,clearing_agent_id,cheque_collection_date,remarks
+## pdc.payment
+[(main)] state,move_count,name,cheque_ref,payment_id,journal_id,partner_id,amount,currency_id,payment_date,date,clearing_date,message_follower_ids,message_ids,activity_ids
+## charges.tariff
+[(main)] state,tariff_type,name,operation_id,transport_mode_id,shipping_line_id,valid_from,valid_to,tariff_base,cargo_type_ids,company_id,mty_move,transhipment,principal_id
+[General] client_label,client_id,currency_id
+[Location] origin_country_id,origin_id,origin_port_id,destination_country_id,destination_id,destination_port_id
+[TAB Charges] charge_tariff_line_ids
+## freight.schedule
+[(main)] source,name,message_follower_ids,activity_ids,message_ids
+[Carrier & Route] shipment_type_ids,carrier_id,voyage_number,vessel_id,scac_number,last_port_call_id,next_port_call_id,exchange_rate,origin_port_id,destination_port_id,imo_number,service_name,transit_time,si_cutoff,sailing_date,last_port_date,next_port_date
+[Departure] estimated_departure_date,actual_departure_date
+[Arrival] estimated_arrival_date,actual_arrival_date
+[Cut-Off] vessel_cut_off,vgm_cut_off
+[TAB Legs Details] leg_ids
+## maintenance.request
+[(main)] state,repair_request_count,request_number,name,container_id,request_user_id,request_type_id,description,request_date,team_id,user_id,company_id,priority,message_follower_ids,message_ids
+[Interior Inspection] interior_check_list_ids
+[Exterior Inspection] exterior_check_list_ids
+## maintenance.repair.request
+[(main)] state,repair_request_number,name,user_id,request_user_id,request_id,principal_id,scheduled_date,approved_date,company_id,currency_id,message_follower_ids,activity_ids,message_ids
+[TAB Repair Job] repair_job_ids,total_cost
+## maintenance.repair.request.job
+[(main)] state,product_id,repair_activity_id,partner_id,description,price_unit,currency_id,quantity
+## nvocc.master.service.job
+[(main)] state,service_job_count,name,mbl_number,message_follower_ids,activity_ids,message_ids
+[General Details] shipment_date,shipment_type_id,cargo_type_id,transport_mode_id,service_mode_id,job_manifest_id,company_id,user_id
+[Port Detail] origin_un_location_id,origin_port_un_location_id,destination_un_location_id,destination_port_un_location_id
+## auto.assign.charges
+[(main)] shipment_type_id,vessel_id,voyage_id,tariff_type,tariff_ids,tariff_for,principal,tariff_line
+[Jobs] job_ids
+## freight.vessel
+[(main)] name,code,carrier_id,imo_number,mmsi_number,category_id,country_id,flag
+[Voyage Numbers] voyage_number_ids
+## freight.voyage
+[(main)] name,vessel_id,shipment_type_ids
+## freight.port
+[(main)] name,code,country_id,coordinates,phone,website,transport_mode_id
+## freight.carrier
+[(main)] logo,name,email,identifier,transport_mode_id,is_sea_carrier,scac_code,airline_prefix,contact_name,partner_id,is_air_carrier,iata_code,is_road_carrier
+[TAB Carrier Agent] carrier_agent_ids
+[TAB Summary] description
+## calendar.event
+[(main)] recurrence_update,name,partner_ids,message_follower_ids,message_ids
+[TAB Meeting Details] start_date,stop_date,start,stop,duration,event_tz,allday,user_id,alarm_ids,location,videocall_location,categ_ids,description
+[TAB Options] recurrency,interval,rrule_type,end_type,count,until,month_by,day,byday,weekday,privacy,show_as
+## res.users
+[(main)] image_1920,name,login,company_id,phone,mobile
+## product.product
+[(main)] pricelist_item_count,image_1920,priority,name,product_template_variant_value_ids,sale_ok,purchase_ok,message_follower_ids,activity_ids,message_ids
+[TAB General Information] detailed_type,product_tooltip,uom_id,uom_po_id,lst_price,tax_string,taxes_id,standard_price,uom_name,default_code,barcode,categ_id,company_id
+[TAB General Information > Internal Notes] description
+[TAB Purchase > Vendor Bills] supplier_taxes_id
+[TAB Inventory > Logistics] weight,weight_uom_name,volume,volume_uom_name
+[TAB Inventory > Packaging] packaging_ids
+[TAB Accounting > Receivables] property_account_income_id,margin_income_account_id,sharing_income_account_id
+[TAB Accounting > Payables] property_account_expense_id,margin_expense_account_id
+## account.journal
+[(main)] name,type,company_id,message_follower_ids,activity_ids,message_ids
+[TAB Journal Entries > Accounting Information] default_account_id,default_account_id,suspense_account_id,profit_account_id,loss_account_id,default_account_id,default_account_id,refund_sequence,code,is_in_hand_journal,currency_id,is_expenses_journal,report_label
+[TAB Journal Entries > Bank Account Number] bank_account_id,bank_id,bank_statements_source
+[TAB Incoming Payments] inbound_payment_method_line_ids
+[TAB Outgoing Payments] outbound_payment_method_line_ids
+[TAB Advanced Settings > Control-Access] type_control_ids,account_control_ids,restrict_mode_hash_table
+[TAB Advanced Settings > Create Invoices upon Emails] alias_id,alias_name,alias_domain
+[TAB Advanced Settings > Electronic Data Interchange] edi_format_ids
+[TAB Advanced Settings > Payment Communications] invoice_reference_type,invoice_reference_model
+[TAB Advanced Settings > Follow Customer Payments] sale_activity_type_id,sale_activity_user_id,sale_activity_note
+[TAB Advanced Settings > Statement Import Map] default_sheet_mapping_id
+## account.account
+[(main)] related_taxes_amount,current_balance,code,name,message_follower_ids,message_ids
+[TAB Accounting] user_type_internal_group,is_security_deposit,user_type_id,non_trade_payable,tax_ids,tag_ids,allowed_journal_ids,currency_id,deprecated,group_id,company_id
+[TAB Automation > Deferred Options] create_asset,manage_asset_per_line,asset_model_id

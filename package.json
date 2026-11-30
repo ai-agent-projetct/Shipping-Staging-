@@ -1,0 +1,14 @@
+{
+  "name": "cargo-erp",
+  "private": true,
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "db:start": "powershell -ExecutionPolicy Bypass -File scripts/db.ps1 start",
+    "db:stop": "powershell -ExecutionPolicy Bypass -File scripts/db.ps1 stop",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "seed": "npm run seed -w server",
+    "fake": "npm run fake -w server --",
+    "test": "npm test -w server"
+  }
+}
